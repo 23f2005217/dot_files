@@ -1,0 +1,1 @@
+/home/gir/fzf_config.sh
